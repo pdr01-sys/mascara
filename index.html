@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <form action="index.html">
+    <label>Nome</label>
+    <input type="text" id="nome" placeholder="digite seu nome" maxlength="9999999"> 
+    
+    <label>Endereço</label>
+    <input type="text" id="endereco" placeholder="digite seu endereço" maxlength="99999999">
+
+    <label>CEP</label>
+    <input type="text" id="cep" placeholder="99.999-999" oninput=mascara_cep() maxlength="10">
+
+    <label>CPF</label>
+    <input type="text" id="cpf" placeholder="999.999.999-99" oninput=mascara_cpf() maxlength="14">
+
+    <label>Telfone</label>
+    <input type="tel" id="telefone" placeholder="(31) 9 9999-9999" oninput=mascara_telefone() maxlength="14">
+
+    <label>CNPJ</label>
+    <input type="text" id="cnpj" placeholder="99.999.999/9999-99" oninput=mascara_cnpj() maxlength="18">
+
+    <label>Codigo</label>
+    <input type="text" id="codigo" placeholder="xx_xx//xxx-xxx.9.xxx" oninput=mascara_codigo() maxlength="20">
+    
+    <input type="submit">
+    </form>
+</body>
+</html>
